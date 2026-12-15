@@ -1,178 +1,271 @@
 
-# 👋 Hi, I'm Naveen Singh Rawat
+<!-- ===================== PREMIUM HERO ===================== -->
 
-### 💻 Software Developer | AI/ML Enthusiast | Problem Solver
+<div align="center">
 
-I'm a Computer Science Engineering student passionate about building practical software solutions, exploring emerging technologies, and solving real-world problems through programming.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,35:102A43,70:164E78,100:087E8B&height=260&section=header&text=NAVEEN%20SINGH%20RAWAT&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=16&descAlignY=57&descColor=8BE9F0&animation=fadeIn&stroke=39D0D8&strokeWidth=1" />
 
-I enjoy developing applications, learning new technologies, and continuously improving my software development skills.
+<br/>
 
-<p align="left">
-  <a href="https://github.com/naveenrwt007">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/naveen-singh-rawat-7b546b214">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+### Building Ideas Into Intelligent Solutions.
+
+<p>
+  Turning curiosity into code, ideas into products, and challenges into opportunities.
+</p>
+
+<br/>
+
+<a href="https://github.com/naveenrwt007">
+  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+<a href="https://www.linkedin.com/in/naveen-singh-rawat-7b546b214">
+  <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D0D8" />
+</a>
+<img src="https://img.shields.io/badge/AI%20%26%20ML-0D1117?style=for-the-badge&logo=openai&logoColor=8957E5" />
+<img src="https://img.shields.io/badge/INNOVATION-0D1117?style=for-the-badge&logo=rocket&logoColor=39D0D8" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,50:39D0D8,100:8957E5&height=3&section=header" width="75%" />
+
+<br/>
+
+**CODE** &nbsp; · &nbsp; **CREATE** &nbsp; · &nbsp; **INNOVATE**
+
+<br/><br/>
+
+</div>
+
+<!-- ===================== END HERO ===================== -->
+
+
+<!-- ===================== ABOUT ME ===================== -->
+
+## 🧑‍💻 About Me
+
+I'm a technology enthusiast passionate about building practical software solutions and exploring emerging technologies.
+
+- 💡 Interested in **Artificial Intelligence, Machine Learning & Software Development**.
+- 🚀 Enjoy transforming ideas into functional applications.
+- 🧠 Continuously learning new tools, frameworks, and technologies.
+- 🛠️ Focused on writing clean code and solving real-world problems.
+- 🎯 Driven by curiosity, creativity, and continuous improvement.
+
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+## 🧰 Tech Arsenal
+
+### Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,js" />
+</p>
+
+### Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,fastapi,flask" />
+</p>
+
+### AI / ML & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode" />
 </p>
 
 ---
 
-## 🚀 About Me
+<!-- ===================== FEATURED PROJECTS ===================== -->
 
-- 🎓 Computer Science Engineering student at Graphic Era Hill University.
-- 💻 Interested in Software Development, Artificial Intelligence and Machine Learning.
-- 🤖 Exploring Computer Vision, Deep Learning and Backend Development.
-- 🧠 Strengthening Data Structures, Algorithms and Problem-Solving skills.
-- 🛠️ Enjoy building practical applications and solving real-world problems.
-- 📚 Always eager to learn and explore emerging technologies.
+## 🚀 Featured Projects
 
----
+Three projects that represent my interests in AI, operating systems, and real-world application development.
 
-## 💻 Technical Skills
+### 01. 🦷 OralVision AI
+**AI-Powered Healthcare Screening Platform**
 
-### Programming Languages
+An AI-assisted healthcare platform designed to support oral and skin condition screening through intelligent image analysis.
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+- AI-driven image analysis.
+- Deep learning-based classification.
+- Explainable AI visualization.
+- Healthcare-focused application workflow.
 
-### Web Development & Backend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### AI/ML & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+[![Explore Project](https://img.shields.io/badge/EXPLORE_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/naveenrwt007/OralVision-AI)
 
 ---
 
-## 🌟 Featured Projects
+### 02. 💻 MiniOS
+**A Mini Operating System Built From Scratch**
 
-### 🦷 1. OralVision AI
-**AI-Assisted Oral & Skin Screening Platform**
+An educational operating system project focused on understanding fundamental OS concepts and low-level system operations.
 
-An intelligent healthcare platform that combines Deep Learning and Explainable AI to assist with preliminary oral and skin image screening.
-
-**Key Features:**
-- AI-powered oral and skin image screening.
-- Deep learning-based image classification.
-- Grad-CAM visualizations for model explainability.
-- Patient and medical record management.
-- JWT authentication and role-based access control.
-- PDF report generation and screening history.
-
-**Tech Stack:** Python, FastAPI, React, MongoDB, PyTorch, Deep Learning.
-
-🔗 [View Repository](https://github.com/naveenrwt007/OralVision-AI)
-
----
-
-### 🖥️ 2. MiniOS
-**Mini Operating System**
-
-A mini operating system project designed to demonstrate fundamental operating system concepts, including booting, memory management, file system operations and command-line interaction.
-
-**Key Features:**
-- USB bootable operating system.
+- Bootable USB-based operating system.
 - Basic command-line shell.
-- File system management.
-- Memory management.
-- Fundamental system-level operations.
+- File system fundamentals.
+- Memory management concepts.
 
-**Tech Stack:** C, C++, Operating System Concepts, System Programming.
-
-🔗 [View Repository](https://github.com/naveenrwt007/MiniOS)
+[![Explore Project](https://img.shields.io/badge/EXPLORE_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/naveenrwt007/MiniOS)
 
 ---
 
-### 🚌 3. Smart Bus Tracking System
-**Real-Time University Bus Tracking Application**
+### 03. 🚌 Smart Bus Tracking System
+**Intelligent Public Transport Tracking**
 
-A full-stack transportation management application designed to help students track university buses, explore routes and access transportation information.
+A smart transportation solution designed to improve bus tracking and passenger convenience through real-time location-based information.
 
-**Key Features:**
-- Real-time GPS bus tracking.
-- Google Maps integration.
-- Route and stop management.
-- Student and driver dashboards.
-- Bus arrival notifications.
-- Student and driver authentication.
+- GPS-based bus tracking.
+- Route and location visualization.
+- Passenger-friendly interface.
+- Smart transportation management.
 
-**Tech Stack:** React, Python, Flask, MongoDB, Google Maps API.
-
-🔗 [View Repository](https://github.com/naveenrwt007/Smart-Bus-Tracking-System)
+[![Explore Project](https://img.shields.io/badge/EXPLORE_PROJECT-181717?style=for-the-badge&logo=github)](https://github.com/naveenrwt007/Smart-Bus-Tracking-System)
 
 ---
 
-## 📂 Other Projects
+<!-- ===================== OTHER PROJECTS ===================== -->
 
-- [MineGuard AI](https://github.com/naveenrwt007/MineGuard-AI)
-- [HireSense AI](https://github.com/naveenrwt007/HireSense-AI)
-- [AI Proctoring](https://github.com/naveenrwt007/AI-Proctoring)
-- [NexaPick](https://github.com/naveenrwt007/NexaPick)
-- [Dynamic DFA](https://github.com/naveenrwt007/Dynamic-DFA)
-- [Insurance Price Prediction](https://github.com/naveenrwt007/Insurance-Price-Prediction)
-- [NammaPIN](https://github.com/naveenrwt007/NammaPIN)
-- [Himalayan Honey](https://github.com/naveenrwt007/Himalayan-Honey)
-- [Healthcare System](https://github.com/naveenrwt007/healthcare-system)
+## 📂 More Projects
 
----
+<div align="center">
 
-## 📊 GitHub Statistics
+### 🔍 Explore My Other Work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=naveenrwt007&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<p>
+  <a href="https://github.com/naveenrwt007/MineGuard-AI">
+    <img src="https://img.shields.io/badge/⛏️_MineGuard_AI-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/naveenrwt007/HireSense-AI">
+    <img src="https://img.shields.io/badge/🎯_HireSense_AI-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/naveenrwt007/AI-Proctoring">
+    <img src="https://img.shields.io/badge/🛡️_AI_Proctoring-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveenrwt007&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<p>
+  <a href="https://github.com/naveenrwt007/NexaPick">
+    <img src="https://img.shields.io/badge/✨_NexaPick-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/naveenrwt007/Dynamic-DFA">
+    <img src="https://img.shields.io/badge/🔄_Dynamic_DFA-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/naveenrwt007/Insurance-Price-Prediction">
+    <img src="https://img.shields.io/badge/📊_Insurance_Price_Prediction-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=naveenrwt007&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<p>
+  <a href="https://github.com/naveenrwt007/NammaPIN">
+    <img src="https://img.shields.io/badge/📍_NammaPIN-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/naveenrwt007/Himalayan-Honey">
+    <img src="https://img.shields.io/badge/🍯_Himalayan_Honey-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/naveenrwt007/healthcare-system">
+    <img src="https://img.shields.io/badge/🏥_Healthcare_System-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
+
+<br/>
+
+<a href="https://github.com/naveenrwt007?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-Explore_More-7B61FF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 ---
+
+<!-- ===================== GITHUB ACTIVITY ===================== -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<!-- REAL CONTRIBUTION ACTIVITY -->
+<a href="https://github.com/naveenrwt007">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=naveenrwt007&theme=github_dark" />
+</a>
+
+<br/><br/>
+
+<!-- PROFILE METRICS -->
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=naveenrwt007&theme=github_dark" />
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=naveenrwt007&theme=github_dark" />
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=naveenrwt007&theme=github_dark" />
+
+<br/><br/>
+
+<!-- CONTRIBUTION CALENDAR -->
+### Contribution Activity
+
+<img width="100%" src="https://ghchart.rshah.org/58A6FF/naveenrwt007" />
+
+<br/>
+
+<!-- PROFILE LINK -->
+<a href="https://github.com/naveenrwt007?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<!-- ====================================================== -->
+<!--                    CURRENT FOCUS                       -->
+<!-- ====================================================== -->
 
 ## 🎯 Current Focus
 
-- 🤖 Developing AI-powered applications.
-- 👁️ Exploring Computer Vision and Deep Learning.
-- ⚡ Improving Backend and Full-Stack Development skills.
-- 🧠 Strengthening Data Structures and Algorithms.
-- 🚀 Building scalable and practical software solutions.
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🤖 Artificial Intelligence</h3>
+      Exploring Machine Learning, Deep Learning and intelligent applications.
+    </td>
+    <td width="50%">
+      <h3>🌐 Full-Stack Development</h3>
+      Building functional and user-focused web applications.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>⚙️ Systems Programming</h3>
+      Understanding operating systems and low-level computing.
+    </td>
+    <td width="50%">
+      <h3>🧠 Problem Solving</h3>
+      Improving programming fundamentals and development practices.
+    </td>
+  </tr>
+</table>
 
 ---
+
+<!-- ====================================================== -->
+<!--                    CONNECT                             -->
+<!-- ====================================================== -->
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, collaborating on projects, and exploring software engineering opportunities.
+<div align="center">
 
-<p align="left">
-  <a href="https://github.com/naveenrwt007">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/naveen-singh-rawat-7b546b214">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+<p>
+  <i>Always interested in connecting with developers, exchanging ideas and exploring opportunities.</i>
 </p>
 
----
+<a href="https://github.com/naveenrwt007">
+  <img src="https://img.shields.io/badge/GitHub-Follow_Me-1F6FEB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/naveen-singh-rawat-7b546b214">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D0D8" />
+</a>
 
-### ⭐ Learning continuously, building consistently, and turning ideas into reality.
+<br/><br/>
 
-**Thanks for visiting my profile!** 😊
+### <span>Think.</span> <span>Build.</span> <span>Learn.</span> <span>Repeat.</span>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:142D4E,100:1F6FEB&height=120&section=footer" width="100%" />
+
+</div>
