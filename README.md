@@ -3,42 +3,56 @@
 
 ### 💻 Software Developer | AI/ML Enthusiast | Problem Solver
 
-Welcome to my GitHub profile! I'm a Computer Science Engineering student passionate about building practical software solutions, exploring emerging technologies, and solving real-world problems through programming.
+I'm a Computer Science Engineering student passionate about building practical software solutions, exploring emerging technologies, and solving real-world problems through programming.
 
-I enjoy learning new technologies, developing projects, and continuously improving my software development skills.
+I enjoy developing applications, learning new technologies, and continuously improving my software development skills.
+
+<p align="left">
+  <a href="https://github.com/naveenrwt007">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/naveen-singh-rawat-7b546b214">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 Computer Science Engineering student.
+- 🎓 Computer Science Engineering student at Graphic Era Hill University.
 - 💻 Interested in Software Development, Artificial Intelligence and Machine Learning.
-- 🧠 Exploring Data Structures, Algorithms, Backend Development and System Design.
-- 🔍 Currently working on Computer Vision and Intelligent Traffic Detection Systems.
-- 🛠️ Enjoy building projects that combine practical problem-solving with technology.
-- 📚 Always eager to learn new technologies and improve my skills.
+- 🤖 Exploring Computer Vision, Deep Learning and Backend Development.
+- 🧠 Strengthening Data Structures, Algorithms and Problem-Solving skills.
+- 🛠️ Enjoy building practical applications and solving real-world problems.
+- 📚 Always eager to learn and explore emerging technologies.
 
 ---
 
 ## 💻 Technical Skills
 
-### 👨‍💻 Programming Languages
+### Programming Languages
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🌐 Web Development & Backend
+### Web Development & Backend
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-### 🤖 AI/ML & Development Tools
+### AI/ML & Tools
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -48,29 +62,73 @@ I enjoy learning new technologies, developing projects, and continuously improvi
 
 ## 🌟 Featured Projects
 
-### 🚦 1. Intelligent Traffic Detection System
+### 🦷 1. OralVision AI
+**AI-Assisted Oral & Skin Screening Platform**
 
-An AI-powered computer vision project focused on detecting traffic-related objects and identifying helmet-related violations using YOLO.
+An intelligent healthcare platform that combines Deep Learning and Explainable AI to assist with preliminary oral and skin image screening.
 
-**Technologies:** Python, YOLO, Computer Vision, Deep Learning.
+**Key Features:**
+- AI-powered oral and skin image screening.
+- Deep learning-based image classification.
+- Grad-CAM visualizations for model explainability.
+- Patient and medical record management.
+- JWT authentication and role-based access control.
+- PDF report generation and screening history.
 
-### 🖥️ 2. Mini Operating System
+**Tech Stack:** Python, FastAPI, React, MongoDB, PyTorch, Deep Learning.
 
-A mini operating system project designed to boot from a USB drive, featuring a basic shell, file system and memory management.
+🔗 [View Repository](https://github.com/naveenrwt007/OralVision-AI)
 
-**Technologies:** C/C++, Operating System Concepts, System Programming.
+---
 
-### ⚙️ 3. Process Synchronization & Memory Management Simulator
+### 🖥️ 2. MiniOS
+**Mini Operating System**
 
-A GUI-based simulator demonstrating process synchronization, memory allocation, mutexes, semaphores and CPU scheduling algorithms.
+A mini operating system project designed to demonstrate fundamental operating system concepts, including booting, memory management, file system operations and command-line interaction.
 
-**Technologies:** Python, Tkinter, Operating System Concepts, FCFS Scheduling.
+**Key Features:**
+- USB bootable operating system.
+- Basic command-line shell.
+- File system management.
+- Memory management.
+- Fundamental system-level operations.
 
-### 🏥 4. Hospital Management System
+**Tech Stack:** C, C++, Operating System Concepts, System Programming.
 
-A C++ application designed to manage patients, doctors, appointments and billing through object-oriented programming.
+🔗 [View Repository](https://github.com/naveenrwt007/MiniOS)
 
-**Technologies:** C++, OOP, Data Management.
+---
+
+### 🚌 3. Smart Bus Tracking System
+**Real-Time University Bus Tracking Application**
+
+A full-stack transportation management application designed to help students track university buses, explore routes and access transportation information.
+
+**Key Features:**
+- Real-time GPS bus tracking.
+- Google Maps integration.
+- Route and stop management.
+- Student and driver dashboards.
+- Bus arrival notifications.
+- Student and driver authentication.
+
+**Tech Stack:** React, Python, Flask, MongoDB, Google Maps API.
+
+🔗 [View Repository](https://github.com/naveenrwt007/Smart-Bus-Tracking-System)
+
+---
+
+## 📂 Other Projects
+
+- [MineGuard AI](https://github.com/naveenrwt007/MineGuard-AI)
+- [HireSense AI](https://github.com/naveenrwt007/HireSense-AI)
+- [AI Proctoring](https://github.com/naveenrwt007/AI-Proctoring)
+- [NexaPick](https://github.com/naveenrwt007/NexaPick)
+- [Dynamic DFA](https://github.com/naveenrwt007/Dynamic-DFA)
+- [Insurance Price Prediction](https://github.com/naveenrwt007/Insurance-Price-Prediction)
+- [NammaPIN](https://github.com/naveenrwt007/NammaPIN)
+- [Himalayan Honey](https://github.com/naveenrwt007/Himalayan-Honey)
+- [Healthcare System](https://github.com/naveenrwt007/healthcare-system)
 
 ---
 
@@ -92,11 +150,11 @@ A C++ application designed to manage patients, doctors, appointments and billing
 
 ## 🎯 Current Focus
 
-- 🚀 Developing AI-powered applications.
-- 🤖 Exploring Computer Vision and Deep Learning.
-- ⚡ Improving Backend Development skills.
-- 🧩 Strengthening Data Structures and Algorithms.
-- 🌐 Building scalable and practical software projects.
+- 🤖 Developing AI-powered applications.
+- 👁️ Exploring Computer Vision and Deep Learning.
+- ⚡ Improving Backend and Full-Stack Development skills.
+- 🧠 Strengthening Data Structures and Algorithms.
+- 🚀 Building scalable and practical software solutions.
 
 ---
 
@@ -106,13 +164,10 @@ I'm always interested in connecting with developers, collaborating on projects, 
 
 <p align="left">
   <a href="https://github.com/naveenrwt007">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/naveen-singh-rawat-7b546b214">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:naveensinghrawar021@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
@@ -121,4 +176,3 @@ I'm always interested in connecting with developers, collaborating on projects, 
 ### ⭐ Learning continuously, building consistently, and turning ideas into reality.
 
 **Thanks for visiting my profile!** 😊
-
